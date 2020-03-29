@@ -45,6 +45,17 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+## Restaurant-Tags
+| Restaurant-Tags | Data Type | Details
+| ----------- | ----------- | ----------- |
+| id | Integer | not null, primary key |
+| restaurant_id | Integer | not null, foreign key |
+| tag_id | Integer | not null, foreign key |
 
-
-| tags | string |
+## Tags
+| Tags | Data Type | Details
+| ----------- | ----------- | ----------- |
+| id | Integer | not null, primary key |
+| photo_url | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
