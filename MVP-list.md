@@ -1,19 +1,20 @@
 ### 1. New account creation, login, and guest/demo login
-### 2. A production README (NB: check out the sample production README)
-### 3. Hosting on Heroku
-### 4. Feature 1
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
-### 5. Feature 2
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
-### 6. Feature 3
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
-### 7. Feature 4
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
+- Users can create accounts and log in and out.
+- There is demo user.
+- You need to be logged in for certain features. (reviews/creating restaurants)
+### 2. Hosting on Heroku
+### 3. Restaurant pages
+- Logged in users can create Restaurants.
+- Users can view restaurants.
+- Owners can edit their restaurants.
+### 4. Searches/tags
+- Users can search for restaurants by name or tag.
+### 5. reviews/ratings
+- Users can review restaurants
+- Restaurants display the average of the reviews
+### 6. Feature map/location
+- Restaurants have a google map API.
+- Nearby restaurants show on the map.
+### 7. Pictures
+- restaurants can have pictures uploaded to them.
+- reviews can have pictures.
