@@ -1,3 +1,4 @@
+## Users
 | Users | Data Type | Details
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
@@ -8,6 +9,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+
+## Restaurants
 | Restaurants | Data Type | Details
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
@@ -19,6 +22,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+## Reviews
 | Reviews | Data Type | Details
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
@@ -32,7 +36,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-| Reviews | Data Type | Details
+## Photos
+| Photos | Data Type | Details
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
 | user_id | Integer | not null, foreign key |
