@@ -1,3 +1,6 @@
+#MVP list
+Hoot is a yelp clone that targets night owls. Only restaurants/businesses that are open after 6:00 pm or before 6:00 am will show up.
+
 ### 1. New account creation, login, and guest/demo login
 - Users can create accounts and log in and out.
 - There is demo user.
