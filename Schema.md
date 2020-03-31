@@ -49,10 +49,3 @@
 | restaurant_id | Integer | not null, foreign key |
 | tag_id | Integer | not null, foreign key |
 
-## Tags
-| Tags | Data Type | Details
-| ----------- | ----------- | ----------- |
-| id | Integer | not null, primary key |
-| photo_url | string | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
