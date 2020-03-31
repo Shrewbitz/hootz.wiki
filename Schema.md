@@ -16,7 +16,6 @@
 | name | String | not null, indexed, unique |
 | owner_id | integer | not null |
 | location | string | not null, indexed, unique |
-| photo_id | integer | foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -30,7 +29,6 @@
 | location | string | not null, indexed, unique |
 | review_score | integer | not null |
 | body | text | not null |
-| photo_id | integer | foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -39,6 +37,8 @@
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
 | user_id | Integer | not null, foreign key |
+| restaurant_id | integer | foreign key |
+| review_id | integer | foreign key |
 | photo_url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
