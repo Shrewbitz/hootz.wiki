@@ -26,8 +26,6 @@
 | restaurant_id | Integer | not null, foreign key |
 | user_id | Integer | not null, foreign key |
 | rating | integer | not null |
-| location | string | not null, indexed, unique |
-| review_score | integer | not null |
 | body | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
