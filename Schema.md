@@ -16,7 +16,6 @@
 | name | String | not null, indexed, unique |
 | owner_id | integer | not null |
 | location | string | not null, indexed, unique |
-| review_score | integer | not null |
 | photo_id | integer | foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
