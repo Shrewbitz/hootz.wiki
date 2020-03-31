@@ -5,7 +5,6 @@
 | username | String | not null, indexed, unique |
 | password_digest | String | not null |
 | session_token | string | not null, indexed, unique |
-| number_of_reviews | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
