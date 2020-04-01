@@ -7,13 +7,18 @@
 ## session
 - /api/session - log in
 - /api/session - log out
-## chirps
-- GET /api/chirps - returns relevant chirps (filtered by data/params)
-- GET /api/chirps/:id - returns chirp
-- POST /api/chirps - creates a chirp
-- PATCH /api/chirps/:id - edit a chirp
-- DELETE /api/chirps/:id - remove a chirp
-## likes
-- POST /api/chirps/:chirp_id/likes - like a chirp
-- DELETE /api/chirps/:chirp_id/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
+## restaurants
+- GET /api/restaurants - returns relevant chirps (filtered by data/params)
+- GET /api/restaurants/:id - returns chirp
+- POST /api/restaurants - creates a chirp
+- PATCH /api/restaurants/:id - edit a chirp
+- DELETE /api/estaurants/:id - remove a chirp
+## reviews
+- POST /api/restaurant/:restaurant_id/review - write a review
+- DELETE /api/restaurant/:restaurant_id/review - delete a review
+- EDIT /api/restaurant/:restaurant_id/review - edit a review
+## restaurant-tags
+- POST /api/restaurant/:restaurant_id/tags - add a tag
+- DELETE /api/restaurant/:restaurant_id/tags - delete a tag
+- EDIT /api/restaurant/:restaurant_id/tags - edit a tag
+
