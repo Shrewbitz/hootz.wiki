@@ -6,10 +6,10 @@ Our components are organized as follows:
 (main component goes here)
 +Footer
 
-`/login`
-  + SessionForm
-`/signup`
-  + SessionForm
++`/login`
+  + LoginForm
++`/signup`
+  + SignUpForm
 + /user
   + EditUserForm
   + CreateRestaurantForm
