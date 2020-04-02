@@ -2,20 +2,23 @@ Our components are organized as follows:
 
 + Root
 + App
-+ NavBar
++SearchbarHeader
 (main component goes here)
-Footer
++Footer
 
 + /login
   + SessionForm
 + /signup
   + SessionForm
++ /user
+  + EditUserForm
+  + CreateRestaurantForm
++ /user/:restaurantId/edit
+  + EditRestaurantForm
 + /restaurant
   + RestaurantIndex
     + RestaurantIndexItem
 + /reviews/new
-  + ReviewForm
-+ /reviews/:reviewId
-  + reviewShow
+  + CreateReviewForm
 + /reviews/:reviewId/edit
-  + reviewForm
+  + EditReviewForm
