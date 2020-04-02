@@ -2,23 +2,17 @@
 
 {
   entities: {
-    users: {
-      6: {
-        id: 5,
-        username: "DrSammy",
-      },
-      7: {
-        id: 7,
-        username: "fewdreview",
-      }
-    },
+   
     restaurants: {
       1: {
         id: 1,
         name: "Five Guys",
         ownerId: 6,
-        hours: "10am - 6pm"
-        location: "9 cherry street"
+        hours: "10am - 6pm",
+        location: "9 cherry street",
+        rating: 4.1,
+        reviewCount: 44
+        pictureCount: 17
       },
       2: {
         id: 2,
@@ -26,6 +20,9 @@
         ownerId: 7,
         hours: "9am - 11pm"
         location: "2305 holland drive"
+        rating: 3.7,
+        reviewCount: 187
+        pictureCount: 122
       },
     },
     reviews: {
