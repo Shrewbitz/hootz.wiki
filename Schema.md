@@ -2,9 +2,13 @@
 | Users | Data Type | Details
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
-| username | String | not null, indexed, unique |
-| password_digest | String | not null |
+| name | string | not null |
+| email | string | not null, indexed, unique |
+| password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
+| zip_code | number | not null |
+| pic_count | number | not null |
+| review_count | number | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -16,6 +20,9 @@
 | name | String | not null, indexed, unique |
 | owner_id | integer | not null |
 | hours | string | |
+| avg_rating | number | not null |
+| pic_count | number | not null |
+| review_count | number | not null |
 | location | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -35,17 +42,29 @@
 | Photos | Data Type | Details
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
-| user_id | Integer | not null, foreign key |
-| restaurant_id | integer | foreign key |
-| review_id | integer | foreign key |
 | photo_url | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## Restaurant-Tags
-| Restaurant-Tags | Data Type | Details
+## Photo_joins
+| Photo_joins | Data Type | Details
+| ----------- | ----------- | ----------- |
+| id | Integer | not null, primary key |
+| user_id | Integer | not null, foreign key |
+| restaurant_id | integer | foreign key |
+| review_id | integer | foreign key |
+
+## Tags
+| Tags | Data Type | Details
+| ----------- | ----------- | ----------- |
+| id | Integer | not null, primary key |
+| tag | string | not null, foreign key |
+
+## Tag_joins
+| tag_joins | Data Type | Details
 | ----------- | ----------- | ----------- |
 | id | Integer | not null, primary key |
 | restaurant_id | Integer | not null, foreign key |
 | tag_id | Integer | not null, foreign key |
+
 
