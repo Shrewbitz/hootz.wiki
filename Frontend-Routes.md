@@ -6,8 +6,6 @@ Our components are organized as follows:
 (main component goes here)
 Footer
 
-+ /
-  + Splash
 + /login
   + SessionForm
 + /signup
