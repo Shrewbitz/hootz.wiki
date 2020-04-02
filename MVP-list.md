@@ -6,7 +6,7 @@ Hoot is a yelp clone that targets night owls. Only restaurants/businesses that a
 - There is demo user.
 - You need to be logged in for certain features. (reviews/creating restaurants)
 ### 2. Hosting on Heroku
-- the project is live on the internet
+- the project is live on the internet.
 ### 3. Restaurant pages
 - Logged in users can create Restaurants.
 - Users can view restaurants.
