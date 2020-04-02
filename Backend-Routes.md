@@ -2,23 +2,23 @@
 - `GET /` StaticPagesController#root
 # API Endpoints
 ## users
- - `GET /api/users` - returns the user information of displayed chirps and for the User Search - ## feature
-- `POST /api/users` - sign up
+- `POST /api/users`  sign up
 ## session
-- `/api/session` - log in
-- `/api/session` - log out
+- `/api/session`  log in
+- `/api/session`  log out
 ## restaurants
-- `GET /api/restaurants` - returns relevant chirps (filtered by data/params)
-- `GET /api/restaurants/:id` - returns chirp
-- `POST /api/restaurants` - creates a chirp
-- `PATCH /api/restaurants/:id` - edit a chirp
-- `DELETE /api/estaurants/:id` - remove a chirp
+- `GET /api/restaurants`  returns an index of restaurants
+- `GET /api/restaurants/:id`  returns a restaurant
+- `POST /api/restaurants`  creates a restaurant
+- `PATCH /api/restaurants/:id`  edits an existing restaurant
+- `DELETE /api/restaurants/:id`  deletes a restaurant
 ## reviews
-- `POST /api/restaurant/:restaurant_id/review` - write a review
-- `DELETE /api/restaurant/:restaurant_id/review` - delete a review
-- `EDIT /api/restaurant/:restaurant_id/review` - edit a review
-## restaurant-tags
-- `POST /api/restaurant/:restaurant_id/tags` - add a tag
-- `DELETE /api/restaurant/:restaurant_id/tags` - delete a tag
-- `EDIT /api/restaurant/:restaurant_id/tags` - edit a tag
-
+- `POST /api/restaurant/:restaurant_id/reviews`  write a review
+- `DELETE /api/restaurant/:restaurant_id/reviews/:review_id`  delete a review
+- `EDIT /api/restaurant/:restaurant_id/reviews/:review_id`  edit a review
+## tags
+- `POST /api/restaurant/:restaurant_id/tags`  add a tag
+- `DELETE /api/restaurant/:restaurant_id/tags/tag_id`  delete a tag
+## photos
+- `POST /api/photo`  add a photo
+- `DELETE /api/photo/photo_id`  delete a photo
