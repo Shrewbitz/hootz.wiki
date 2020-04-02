@@ -23,7 +23,8 @@
 | avg_rating | number | not null |
 | pic_count | number | not null |
 | review_count | number | not null |
-| location | string | not null, indexed, unique |
+| website | string |  |
+| location | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
