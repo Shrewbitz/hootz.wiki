@@ -20,7 +20,9 @@ Hoot is a yelp clone that targets night owls. Only restaurants/businesses that a
 ### 6. Feature map/location
 - Restaurants have a google map API.
 - Nearby restaurants show on the map.
-### 7. Pictures
+### 7. Production README
+- Have a fully fleshed out README.
+### 8. (BONUS) Pictures
 - Restaurants can have pictures uploaded to them.
 - Reviews can have pictures.
 - Restaurants and users show the total number of pictures associated with them.
