@@ -12,11 +12,11 @@ Hoot is a yelp clone that targets night owls. Only restaurants/businesses that a
 - Logged in users can create Restaurants.
 - Users can view restaurants.
 - Owners can edit their restaurants.
-### 4. Pictures
+### 4. Pictures (4/10, 4/11)
 - Restaurants can have pictures uploaded to them.
 - Reviews can have pictures.
 - Restaurants and users show the total number of pictures associated with them.
-### 5. Searches/tags (4/10, 4/13)
+### 5. Searches/tags (4/12, 4/13)
 - Users can search for restaurants by name or tag.
 ### 6. reviews/ratings (4/14, 4/15)
 - Users can review restaurants
