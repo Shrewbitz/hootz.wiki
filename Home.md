@@ -1,4 +1,4 @@
-Welcome to the hoot wiki!
+Welcome to the Hootz wiki!
 
 
    
